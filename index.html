@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090a">
+  <title>Smith Lopes — Cinematographer &amp; Designer in Vasai</title>
+  <meta name="description" content="Smith Lopes is a cinematographer and graphic designer in Vasai, Maharashtra. Explore wedding films, event and travel reels, automotive visuals, posters and flyers.">
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="preload" as="image" href="assets/images/smith.webp">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>#intro,#again,#showreel,#work,.scroll,.actions,nav a[href="#work"]{display:none}</style></noscript>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+      <path d="M3.3 21 4.6 16.4a9.3 9.3 0 1 1 3.5 3.5L3.3 21Z" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"/>
+      <path fill="currentColor" d="M9.1 6.9c.3 0 .5 0 .7.5l1 2.3c.2.4 0 .6-.2.9l-.7.8c-.2.2 0 .5.2.8.7 1.2 1.9 2.1 3.1 2.5.4.2.5.1.7-.1l.9-1.2c.2-.2.4-.3.7-.1l2.1 1c.4.2.5.3.5.6 0 .6-.2 1.5-.8 1.9-.8.6-1.6.9-2.8.6-3.2-.8-5.7-3-7.1-5.7-1-1.9-.4-3.4.6-4.4.4-.4.7-.4 1.1-.4Z"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.2Q6 2.5 7.6 3.4L21 11.2Q22.3 12 21 12.8L7.6 20.6Q6 21.5 6 19.8Z" fill="currentColor"/></symbol>
+    <symbol id="replay" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1 7M3 4v6h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M4 4 20 20M4 20 20 4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.6" cy="6.7" r="1.2" fill="currentColor"/></symbol>
+  </svg>
+  <a class="skip" href="#work">Skip to work</a>
+  <header id="header">
+    <div class="wrap bar">
+      <a class="brand" href="#home"><img src="assets/signature.svg" alt="Smith Lopes — Home"></a>
+      <nav aria-label="Main" id="navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn outline talk" href="https://wa.me/918554961854?text=Hi%20Smith%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Let's talk on WhatsApp"><svg><use href="#whatsapp"/></svg>Let's Talk</a>
+      <button id="menu" aria-controls="navigation" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-label="Introduction">
+      <div class="portrait">
+        <img fetchpriority="high" src="assets/images/smith.webp" width="1122" height="1402" alt="Smith Lopes holding his camera">
+        <video id="intro" preload="none" muted playsinline disablepictureinpicture aria-hidden="true" poster="assets/images/sensor.jpg" src="assets/video/intro.mp4"></video>
+      </div>
+      <div class="wrap hero-inner">
+        <div class="headline">
+          <p class="eyebrow">Cinematographer &amp; Designer</p>
+          <h1>From ordinary<br>to <em>extraordinary.</em></h1>
+          <div class="actions">
+            <button id="showreel" class="btn gold"><svg><use href="#play"/></svg>Watch Showreel</button>
+            <a href="#work" class="btn outline">View Work</a>
+          </div>
+        </div>
+        <div class="hero-controls">
+          <a href="#work" class="scroll"><span class="mouse"></span>Scroll to explore</a>
+          <button id="again"><svg><use href="#replay"/></svg><span>Replay intro</span></button>
+        </div>
+      </div>
+    </section>
+    <section id="work" class="wrap section">
+      <div class="section-top">
+        <h2>Selected <em>Work</em></h2>
+        <div class="filter" role="group" aria-label="Filter selected work">
+          <button aria-pressed="true" data-filter="all">All</button>
+          <button aria-pressed="false" data-filter="film">Cinematography</button>
+          <button aria-pressed="false" data-filter="design">Design</button>
+        </div>
+      </div>
+      <div class="projects" id="projects"></div>
+    </section>
+    <section id="about" class="panel">
+      <div class="wrap about section">
+        <div class="photo"><img loading="lazy" width="864" height="1105" src="assets/images/about.webp" alt="Smith outdoors with a camera"></div>
+        <div>
+          <p class="eyebrow">Behind the camera</p>
+          <h2>I'm <em>Smith Lopes.</em></h2>
+          <p>I'm a digital cinematographer and designer based in Vasai, Maharashtra. Over the past four years, I've filmed events, made travel reels and worked with Indian automotive clients.</p>
+          <p>My favourite moments are often the quiet ones. A glance before the vows. The last patch of sunlight on a winding road. Those are the details I look for when I film.</p>
+          <a class="social" href="https://www.instagram.com/smithlopes1701_/" rel="noopener" target="_blank"><svg><use href="#ig"/></svg>@smithlopes1701_</a>
+        </div>
+      </div>
+    </section>
+    <section id="services" class="wrap services section">
+      <div><p class="eyebrow">Services</p><h2>What I <em>do</em></h2></div>
+      <div class="offers">
+        <details open>
+          <summary>Wedding &amp; event films</summary>
+          <p>From family celebrations to live events, I film the day as it unfolds and edit the footage into a short highlight film or a longer event video.</p>
+        </details>
+        <details>
+          <summary>Travel &amp; event reels</summary>
+          <p>Short, vertical edits for social media. I build each reel around the rhythm of a place, a performance or the people at your event.</p>
+        </details>
+        <details>
+          <summary>Automotive cinematography</summary>
+          <p>Detail shots, driving sequences and launch coverage for automotive brands. We plan the locations, lighting and shot list around the vehicle.</p>
+        </details>
+        <details>
+          <summary>Graphic design</summary>
+          <p>Custom posters and flyers for events, announcements and promotions, sized for print or social media.</p>
+        </details>
+      </div>
+    </section>
+    <section id="contact" class="panel">
+      <div class="wrap contact section"><img loading="lazy" class="garden" src="assets/images/garden.webp" alt="Smith Lopes in a sunlit garden" width="3072" height="4096"><div class="enquiry">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's work <em>together.</em></h2>
+        <p>For a quote, send me your project details, dates and location.</p>
+        <a class="btn gold" href="https://wa.me/9112345678?text=Hi%20Smith%2C%20could%20I%20get%20a%20quote%20for%20my%20project%3F" target="_blank" rel="noopener"><svg><use href="#whatsapp"/></svg>Chat on WhatsApp</a>
+        <a class="phone" href="tel:+9112345678">+91 12345 12345</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="#home" class="brand"><img src="assets/signature.svg" alt="Smith Lopes — Back to top"></a>
+    <span>© <span id="year">2026</span> Smith Lopes</span>
+    <a class="social" href="https://www.instagram.com/smithlopes1701_/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>Instagram</a>
+  </footer>
+  <dialog aria-labelledby="viewer-title" id="viewer">
+    <div class="film-head">
+      <div><p id="viewer-type"></p><h3 id="viewer-title"></h3></div>
+      <button class="dismiss" aria-label="Close viewer"><svg><use href="#close"/></svg></button>
+    </div>
+    <div class="screen"></div>
+    <p id="description"></p>
+  </dialog>
+</body>
+</html>
